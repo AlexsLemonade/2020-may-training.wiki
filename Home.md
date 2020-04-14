@@ -1,16 +1,21 @@
-# Welcome to the CCDL May 2020 Virtual Training Workshop
+# CCDL May 2020 Virtual Training: May 2020
+
+Dates: 2020-05-04 through 2020-05-08
 
 ## Getting Started
 
 [Code of Conduct](https://github.com/AlexsLemonade/2020-may-training/blob/master/code-of-conduct.md)
 
-Here will go the instructions for getting set up on Mac, Windows, or Linux with Zoom, Slack and RStudio.
+We will be using Zoom for videoconferencing and Slack for a chat forum to communicate during the workshop. If you do not already have the software for these services installed, please follow the instructions linked below. 
 
-### MacOS
+Sign up for the **Cancer Data Science** Slack workspace at http://ccdatalab.org/slack. Please use your full name in your profile, so we can find you easily and add you to the private meeting channel.
 
-### Windows
 
-### Linux
+#### MacOS
+
+#### Windows
+
+#### Linux
 
 
 
