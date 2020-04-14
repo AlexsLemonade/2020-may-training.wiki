@@ -24,7 +24,4 @@ Sign up for the **Cancer Data Science** Slack workspace at http://ccdatalab.org/
 Video instruction via Zoom will occur on Monday and Wednesday, and CCDL instructors will be available for consultation on Tuesday and Thursday afternoons to help you work through training materials and your own data.
 On Friday, we will reconvene for some final questions, and to allow you to present the projects you have worked on to the other workshop participants.
 
-For more details on the schedule for each day, [[click here|Schedule]] or on the *Schedule* link on the upper right of this page. 
-
-Tables of the schedule broken out by day - when it's a "day 3" link to "day 3" instructions
-Tables should include links to "cheatsheets" and the GitHub pages versions of notebooks
+For more details on the schedule for each day, [[click here|Schedule]] or on the **Schedule** link on the upper right of this page. 
