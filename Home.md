@@ -4,6 +4,7 @@ Dates: 2020-05-04 through 2020-05-08
 
 ## Getting Started
 
+[R Pre Workshop Prep](https://github.com/AlexsLemonade/2020-may-training/blob/master/R-prep.md)
 [Code of Conduct](https://github.com/AlexsLemonade/2020-may-training/blob/master/code-of-conduct.md)
 
 We will be using Zoom for videoconferencing and Slack for a chat forum to communicate during the workshop. If you do not already have the software for these services installed, please follow the instructions linked below. 
