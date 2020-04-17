@@ -6,14 +6,20 @@ Dates: 2020-05-04 through 2020-05-08
 
 ### Pre-workshop prep
 
-Please review the [Code of Conduct](https://github.com/AlexsLemonade/2020-may-training/blob/master/code-of-conduct.md).
-If you are new to using R, we've [assembled some resources for getting starting with R](https://github.com/AlexsLemonade/2020-may-training/blob/master/R-prep.md#pre-workshop-prep-for-r-programming) that can optionally help prepare you for the workshop. 
+* Please review the [Code of Conduct](https://github.com/AlexsLemonade/2020-may-training/blob/master/code-of-conduct.md).
+* If you are new to using R, we've [assembled some resources for getting starting with R](https://github.com/AlexsLemonade/2020-may-training/blob/master/R-prep.md#pre-workshop-prep-for-r-programming) that can optionally help prepare you for the workshop.
+* Please install the required software and take a look at how we intend to use during the workshop (see below).
 
 ### Required software
 
-We will be using Zoom for videoconferencinghttps://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md) and [Slack for a chat forum](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md) to communicate during the workshop. If you do not already have the software for these services installed, please follow the instructions linked below. 
+We will be using Zoom for videoconferencing and Slack for a chat forum to communicate during the workshop. If you do not already have the software for these services installed, please follow the instructions linked below. 
 
 Sign up for the **Cancer Data Science** Slack workspace at http://ccdatalab.org/slack. Please use your full name in your profile, so we can find you easily and add you to the private meeting channel.
+
+Take a look at our procedures to familiarize yourself with how we will be using these platforms throughout training:
+
+* [Zoom procedures](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md)
+* [Slack procedures](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md)
 
 #### MacOS
 
