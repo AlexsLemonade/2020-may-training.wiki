@@ -15,7 +15,7 @@ On consultation days, CCDL staff will be available to answer questions and provi
 |             | Exercises Introduction: [Intro to R](https://github.com/AlexsLemonade/training-modules/blob/master/intro-to-R-tidyverse/04a-intro_to_R_exercise.Rmd)|
 | 4:00        | End             |
 | **Day 2**   |  **Tuesday, 2020-05-05**                                     |
-| 12:00 PM    | Consultation day: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md) and [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md).   |
+| 12:00 PM    | _Consultation day_: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md) and [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md).   |
 | 4:00        | End              |
 | **Day 3**   |  **Wednesday, 2020-05-06**                                   |
 | 12:00 PM    | Bulk RNA-seq I: [QC, trim, and quantification with Salmon](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/01-qc_trim_quant.md)            |
@@ -26,7 +26,7 @@ On consultation days, CCDL staff will be available to answer questions and provi
 |             | Exercise Introduction: [Bulk RNA-seq](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/06-bulk_rnaseq_exercise.Rmd)     |
 | 4:00        | End                                            |
 | **Day 4**   | **Thursday, 2020-05-07**                                           |
-| 12:00 PM    | Consultation day: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md) and [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md). |
+| 12:00 PM    | _Consultation day_: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md) and [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md). |
 | 4:00        | End              |
 | **Day 5**   | **Friday, 2020-05-08**                                           |
 | 12:00 PM    | Analyze your own data (or some stuff we have)!                   |
