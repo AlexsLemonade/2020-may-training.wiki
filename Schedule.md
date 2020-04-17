@@ -1,3 +1,7 @@
+On instruction days, CCDL staff will lead you through course material using [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md), [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md), and RStudio Server. We will record instruction and provide it to workshop attendees so they can revisit it outside of workshop hours or in case they experience disruptions during live instruction. (Don’t worry, we don’t understand the passage of time anymore, either!)
+
+On consultation days, CCDL staff will be available to answer questions and provide any 1:1 assistance as you work through exercise notebooks we provide or work with your own transcriptomic data. We’ll use Zoom and Slack for these days, too.
+
 # Virtual Workshop Schedule
 
 | Time        | Topic                                          |
