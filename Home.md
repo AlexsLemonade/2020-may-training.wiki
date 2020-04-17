@@ -12,7 +12,9 @@ Dates: 2020-05-04 through 2020-05-08
 
 ### Required software
 
-We will be using Zoom for videoconferencing and Slack for a chat forum to communicate during the workshop. If you do not already have the software for these services installed, please follow the instructions linked below. 
+We will be using Zoom for videoconferencing and Slack for a chat forum to communicate during the workshop. 
+If you do not already have the software for these services installed, please follow the instructions linked below. All other software required for the workshop will be installed on an RStudio Server.
+Keep an eye out for more information about logging into RStudio.
 
 You will need to sign up for the **Cancer Data Science** Slack workspace at http://ccdatalab.org/slack. Please use your full name in your profile, so we can find you easily and add you to the private meeting channel.
 
