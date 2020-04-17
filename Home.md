@@ -1,4 +1,4 @@
-# CCDL May 2020 Virtual Training: May 2020
+# CCDL Virtual Training: May 2020
 
 Dates: 2020-05-04 through 2020-05-08
 
