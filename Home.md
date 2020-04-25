@@ -44,4 +44,10 @@ _Coming soon_
 Video instruction via Zoom will occur on Monday and Wednesday, and CCDL instructors will be available for consultation on Tuesday and Thursday afternoons to help you work through training materials and your own data.
 On Friday, we will reconvene for some final questions, and to allow you to present the projects you have worked on to the other workshop participants.
 
-For more details on the schedule for each day, [[click here|Schedule]] or on the **Schedule** link on the upper right of this page. 
+### Workshop structure
+
+On instruction days, CCDL staff will lead you through course material using [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md), [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md), and RStudio Server. We will record instruction and provide it to workshop attendees so they can revisit it outside of workshop hours or in case they experience disruptions during live instruction.
+
+On consultation days, CCDL staff will be available to answer questions and provide any 1:1 assistance as you work through exercise notebooks we provide or work with your own transcriptomic data. We’ll use Zoom and Slack for these days, too.
+
+**For more details on the schedule for each day, [[click here|Schedule]] or on the **Schedule** link on the upper right of this page.**
