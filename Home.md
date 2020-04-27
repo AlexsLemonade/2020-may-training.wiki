@@ -35,10 +35,6 @@ Please take a look at our procedures to familiarize yourself with how we will be
 * [Zoom instructions](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/windows-instructions.md#zoom)
 * [Slack instructions](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/windows-instructions.md#slack)
 
-#### Linux
-
-_Coming soon_
-
 ## Schedule
 
 Video instruction via Zoom will occur on Monday and Wednesday, and CCDL instructors will be available for consultation on Tuesday and Thursday afternoons to help you work through training materials and your own data.
