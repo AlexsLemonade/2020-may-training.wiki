@@ -1,4 +1,3 @@
-# Workshop structure
 
 Our goals in constructing the virtual workshop structure are the following:
 
