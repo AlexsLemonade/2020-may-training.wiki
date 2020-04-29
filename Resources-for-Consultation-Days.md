@@ -6,7 +6,7 @@ On this page, we've assembled some resources you may find helpful during these s
 
 ### Module cheatsheets
 
-The [`modules-cheatsheets` directory](https://github.com/AlexsLemonade/training-modules/tree/master/module-cheatsheets) of our [GitHub repository of training materials](https://github.com/AlexsLemonade/training-modules) contains Markdown and PDF version of "cheatsheets" that contain tables with short descriptions of functions used throughout training modules and links to documentation.
+The [`modules-cheatsheets` directory](https://github.com/AlexsLemonade/training-modules/tree/856e4bdac6baa622e62786cb609209d87a879f9b/module-cheatsheets) of our [GitHub repository of training materials](https://github.com/AlexsLemonade/training-modules) contains Markdown and PDF version of "cheatsheets" that contain tables with short descriptions of functions used throughout training modules and links to documentation.
 
 * Introduction to R/Tidyverse cheatsheet ([View Markdown](https://github.com/AlexsLemonade/training-modules/blob/856e4bdac6baa622e62786cb609209d87a879f9b/module-cheatsheets/intro-to-R-tidyverse-cheatsheet.md), [Download PDF](https://github.com/AlexsLemonade/training-modules/raw/856e4bdac6baa622e62786cb609209d87a879f9b/module-cheatsheets/intro-to-R-tidyverse-cheatsheet.pdf))
 * RNA-seq module cheatsheet ([View Markdown](https://github.com/AlexsLemonade/training-modules/blob/856e4bdac6baa622e62786cb609209d87a879f9b/module-cheatsheets/RNA-seq-cheatsheet.md), [Download PDF](https://github.com/AlexsLemonade/training-modules/raw/856e4bdac6baa622e62786cb609209d87a879f9b/module-cheatsheets/RNA-seq-cheatsheet.pdf))
