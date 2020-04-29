@@ -3,7 +3,7 @@
 
 | Time        | Topic                                          |
 |-------------|------------------------------------------------|
-| **Day 1**   | **Monday, 2020-05-04** <br> [Introduction to R and Tidyverse](https://github.com/AlexsLemonade/training-modules/blob/master/intro-to-R-tidyverse/README.md)                        |
+| **Day 1**   | **Monday, 2020-05-04** <br> [Introduction to R and Tidyverse](https://github.com/AlexsLemonade/training-modules/blob/856e4bdac6baa622e62786cb609209d87a879f9b/intro-to-R-tidyverse/README.md)                        |
 | 12:00 PM    | Welcome, Introductions and Getting Started |
 | 12:30       | [Introduction to R](https://alexslemonade.github.io/training-modules/intro-to-R-tidyverse/01-intro_to_base_R.nb.html)                                |
 | 1:15        | Break                        |
@@ -15,7 +15,7 @@
 | **Day 2**   |  **Tuesday, 2020-05-05**                                    |
 | 12:00 PM    | [_Consultation day_](https://github.com/AlexsLemonade/2020-may-training/wiki/Workshop-Structure#consultation-days): CCDL Staff will be available for assistance via [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md) and [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md#zoom-on-consultation-days). <br> See our [Resources for Consultation Days](https://github.com/AlexsLemonade/2020-may-training/wiki/Resources-for-Consultation-Days) page.   |
 | 4:00        | End              |
-| **Day 3**   |  **Wednesday, 2020-05-06** <br> [Bulk RNA-seq](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/README.md)                                  |
+| **Day 3**   |  **Wednesday, 2020-05-06** <br> [Bulk RNA-seq](https://github.com/AlexsLemonade/training-modules/tree/856e4bdac6baa622e62786cb609209d87a879f9b/RNA-seq/README.md)                                  |
 | 12:00 PM    | Bulk RNA-seq I: [QC, trim, and quantification with Salmon](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/01-qc_trim_quant.md)            |
 | 12:45       | Bulk RNA-seq II: [Gene-Level Summaries with tximport](https://alexslemonade.github.io/training-modules/RNA-seq/02-gastric_cancer_tximport.nb.html) |
 | 1:30        | Bulk RNA-seq III: [Exploratory Analyses](https://alexslemonade.github.io/training-modules/RNA-seq/03-gastric_cancer_exploratory.nb.html) |
