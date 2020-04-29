@@ -1,19 +1,26 @@
-### Github Repository
+### Github Repositories
 
-All CCDL training materials are available on Github, in the [training-modules repository](https://github.com/AlexsLemonade/training-modules).
+CCDL training materials are available on Github, in either this training-specific [2020-may-training repository](https://github.com/AlexsLemonade/2020-may-training) or our shared [training-modules repository](https://github.com/AlexsLemonade/training-modules).
 
-Each individual module is in found a subfolder of the main page, along with folders containing cheat sheets and setup instructions.
+### Slides
+
+PDF versions of the slides we present in this workshop can be found in the [slides directory](https://github.com/AlexsLemonade/2020-may-training/tree/master/slides) of the `2020-may-training` repository, and are also linked to directly from the [[Schedule]] page.
+
+### Module Structure
+
+In the `training-modules` repository, each individual module is in found a subfolder of the main page, along with folders containing cheat sheets and setup instructions.
 
 In this training workshop, we will be using the following modules:
  
 - [Intro to R and the Tidyverse](https://github.com/AlexsLemonade/training-modules/tree/master/intro-to-R-tidyverse)
 - [RNA-Seq](https://github.com/AlexsLemonade/training-modules/tree/master/RNA-seq)
 
-### Module layout
+
+The layout of the `training-modules` folders follow a common general structure. 
 
 <img src="https://github.com/AlexsLemonade/training-modules/blob/db20b655d60cadda15fdaeea80823fabf6314821/module_structure_detail.png" alt="Module Structure" width=600>
 
-In these folders, you will notice that there are two or three versions of some notebook files. 
+In these folders, you will notice that there may be two or three versions of some notebook files. 
 For example, there is a `01-intro_to_base_R-live.Rmd`, a `01-intro_to_base_R.Rmd`, and a `01-intro_to_base_R.nb.html`.
 - The version with `-live.Rmd` at the end is an incomplete version of the notebook, missing some code that will be filled in during the workshop. 
 - The `.Rmd` file (with no `-live`) is a fully completed version of the notebook, useful for reference in case you might have missed any steps during the workshop.
@@ -25,4 +32,4 @@ These are formatted both as markdown files and PDFs, with the latter likely most
 
 ### RStudio Server
 
-Files required for participation in the workshop will be preloaded for each user on the RStudio server.
+Notebooks and data files required for participation in the workshop will be preloaded for each user on the RStudio server.
