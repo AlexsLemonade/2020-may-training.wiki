@@ -3,29 +3,30 @@
 
 | Time        | Topic                                          |
 |-------------|------------------------------------------------|
-| **Day 1**   | **Monday, 2020-05-04**                         |
+| **Day 1**   | **Monday, 2020-05-04** <br> [Introduction to R and Tidyverse](https://github.com/AlexsLemonade/training-modules/blob/master/intro-to-R-tidyverse/README.md)                        |
 | 12:00 PM    | Welcome, Introductions and Getting Started |
-|             | [Introduction to R](https://alexslemonade.github.io/training-modules/intro-to-R-tidyverse/01-intro_to_base_R.nb.html)                                |
-|             | [R Introduction to ggplot](https://alexslemonade.github.io/training-modules/intro-to-R-tidyverse/02-intro_to_ggplot2.nb.html)      |
-|             | Break                        |
-|             | [R Introduction to tidyverse](https://alexslemonade.github.io/training-modules/intro-to-R-tidyverse/03-intro_to_tidyverse.nb.html)      |
-|             | Exercises Introduction: [Intro to R](https://github.com/AlexsLemonade/training-modules/blob/master/intro-to-R-tidyverse/04a-intro_to_R_exercise.Rmd)|
+| 12:30       | [Introduction to R](https://alexslemonade.github.io/training-modules/intro-to-R-tidyverse/01-intro_to_base_R.nb.html)                                |
+| 1:15        | Break                        |
+| 1:30        | [R Introduction to ggplot](https://alexslemonade.github.io/training-modules/intro-to-R-tidyverse/02-intro_to_ggplot2.nb.html)      |
+| 2:15        | Break                        |
+| 2:30        | [R Introduction to tidyverse](https://alexslemonade.github.io/training-modules/intro-to-R-tidyverse/03-intro_to_tidyverse.nb.html)      |
+| 3:15        | Exercises Introduction: [Intro to R](https://github.com/AlexsLemonade/training-modules/blob/master/intro-to-R-tidyverse/04a-intro_to_R_exercise.Rmd) <br> See the [intro to R module cheatsheet](https://github.com/AlexsLemonade/training-modules/blob/master/module-cheatsheets/intro-to-R-tidyverse-cheatsheet.md) for documentation on the functions used in the module. |
 | 4:00        | End             |
-| **Day 2**   |  **Tuesday, 2020-05-05**                                     |
-| 12:00 PM    | _Consultation day_: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md) and [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md).   |
+| **Day 2**   |  **Tuesday, 2020-05-05**                                    |
+| 12:00 PM    | _Consultation day_: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md) and [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md#consultation-days). <br> You may also want to take a look at the [module cheatsheets directory](https://github.com/AlexsLemonade/training-modules/tree/master/module-cheatsheets) for assistance.   |
 | 4:00        | End              |
-| **Day 3**   |  **Wednesday, 2020-05-06**                                   |
+| **Day 3**   |  **Wednesday, 2020-05-06** <br> [Bulk RNA-seq](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/README.md)                                  |
 | 12:00 PM    | Bulk RNA-seq I: [QC, trim, and quantification with Salmon](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/01-qc_trim_quant.md)            |
-|             | Bulk RNA-seq II: [Gene-Level Summaries with tximport](https://alexslemonade.github.io/training-modules/RNA-seq/02-gastric_cancer_tximport.nb.html) |
-|             | Break                                          |
-|             | Bulk RNA-seq III: [Exploratory Analyses](https://alexslemonade.github.io/training-modules/RNA-seq/03-gastric_cancer_exploratory.nb.html) |
-|             | Bulk RNA-seq IV: Differential Expression Analysis: [tximport](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/04-nb_cell_line_tximport.md), [Differential Expression](https://alexslemonade.github.io/training-modules/RNA-seq/05-nb_cell_line_DESeq2.nb.html)               |
-|             | Exercise Introduction: [Bulk RNA-seq](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/06-bulk_rnaseq_exercise.Rmd)     |
+| 12:45       | Bulk RNA-seq II: [Gene-Level Summaries with tximport](https://alexslemonade.github.io/training-modules/RNA-seq/02-gastric_cancer_tximport.nb.html) |
+| 1:30        | Bulk RNA-seq III: [Exploratory Analyses](https://alexslemonade.github.io/training-modules/RNA-seq/03-gastric_cancer_exploratory.nb.html) |
+| 2:15        | Break                                          |
+| 2:30        | Bulk RNA-seq IV: Differential Expression Analysis: [tximport](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/04-nb_cell_line_tximport.md), [Differential Expression](https://alexslemonade.github.io/training-modules/RNA-seq/05-nb_cell_line_DESeq2.nb.html)               |
+| 3:15        | Exercise Introduction: [Bulk RNA-seq](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/06-bulk_rnaseq_exercise.Rmd) <br> See the [bulk RNA-seq module cheatsheet](https://github.com/AlexsLemonade/training-modules/blob/master/module-cheatsheets/RNA-seq-cheatsheet.md) for documentation on the functions used in the module.   |
 | 4:00        | End                                            |
 | **Day 4**   | **Thursday, 2020-05-07**                                           |
-| 12:00 PM    | _Consultation day_: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md) and [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md). |
+| 12:00 PM    | _Consultation day_: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md) and [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md#consultation-days). <br> You may also want to take a look at the [module cheatsheets directory](https://github.com/AlexsLemonade/training-modules/tree/master/module-cheatsheets) for assistance. |
 | 4:00        | End              |
 | **Day 5**   | **Friday, 2020-05-08**                                           |
-| 12:00 PM    | _Consultation day_: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md) and [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md).                  |
+| 12:00 PM    | _Consultation day_: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md) and [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md#consultation-days). <br> You may also want to take a look at the [module cheatsheets directory](https://github.com/AlexsLemonade/training-modules/tree/master/module-cheatsheets) for assistance.                 |
 | 2:00        | Presentations |
 | 4:00        | Adjourn   |
