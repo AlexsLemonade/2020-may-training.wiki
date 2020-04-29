@@ -4,8 +4,8 @@
 | Time        | Topic                                          |
 |-------------|------------------------------------------------|
 | **Day 1**   | **Monday, 2020-05-04** <br> [Introduction to R and Tidyverse](https://github.com/AlexsLemonade/training-modules/blob/856e4bdac6baa622e62786cb609209d87a879f9b/intro-to-R-tidyverse/README.md)                        |
-| 12:00 PM    | Welcome, Introductions and Getting Started |
-| 12:30       | [Introduction to R](https://alexslemonade.github.io/training-modules/intro-to-R-tidyverse/01-intro_to_base_R.nb.html)                                |
+| 12:00 PM    | Welcome, Introductions and Getting Started     <br>[Welcome Slides (PDF)](https://github.com/AlexsLemonade/2020-may-training/raw/master/slides/2020-05-04_01_Workshop_Introduction.pdf)|
+| 12:30       | [Introduction to R](https://alexslemonade.github.io/training-modules/intro-to-R-tidyverse/01-intro_to_base_R.nb.html)     <br>[Intro to RStudio Slides (PDF)](https://github.com/AlexsLemonade/2020-may-training/raw/master/slides/2020-05-04_02_Intro_to_RStudio_Server.pdf)|
 | 1:15        | Break                        |
 | 1:30        | [R Introduction to ggplot](https://alexslemonade.github.io/training-modules/intro-to-R-tidyverse/02-intro_to_ggplot2.nb.html)      |
 | 2:15        | Break                        |
