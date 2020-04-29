@@ -28,5 +28,5 @@
 | 4:00        | End              |
 | **Day 5**   | **Friday, 2020-05-08**                                           |
 | 12:00 PM    | _Consultation day_: Analyze your own data (or some stuff we have)! <br> CCDL Staff will be available for assistance via [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md) and [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md#consultation-days). <br> You may also want to take a look at the [module cheatsheets directory](https://github.com/AlexsLemonade/training-modules/tree/master/module-cheatsheets) for assistance.                 |
-| 2:00        | Presentations |
+| 2:00        | [Presentations](https://github.com/AlexsLemonade/2020-may-training/wiki/Workshop-Structure#presentations) |
 | 4:00        | Adjourn   |
