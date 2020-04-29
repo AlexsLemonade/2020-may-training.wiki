@@ -2,7 +2,7 @@ Our consultation days (Tuesday May 5th, Thursday May 7th, and the first half of 
 
 You can review the previous day's instruction materials, work through exercise notebooks we provide, or analyze your own data.
 
-On this page, we've assembled some resources you may find helpful during these sessions. For more information about the structure of consultation days and how to get help, please review [the Consultation days section of the Workshop Structure page](https://github.com/AlexsLemonade/2020-may-training/wiki/Workshop-Structure#consultation-days).
+On this page, we've assembled some resources you may find helpful during these sessions. For more information about the structure of consultation days and how to get help, please review [the Consultation days section of the Workshop Structure page](Workshop-Structure#consultation-days).
 
 ### Module cheatsheets
 
