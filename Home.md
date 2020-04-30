@@ -8,7 +8,7 @@ Dates: 2020-05-04 through 2020-05-08
 
 * Please review the [Code of Conduct](https://github.com/AlexsLemonade/2020-may-training/blob/master/code-of-conduct.md).
 * If you are new to using R, we've [assembled some resources for getting starting with R](https://github.com/AlexsLemonade/2020-may-training/blob/master/R-prep.md#pre-workshop-prep-for-r-programming) that can optionally help prepare you for the workshop.
-* Please install the [[required software]] and take a look at how we intend to use during the workshop (see below).
+* Please install the [required software](software-setup) and take a look at how we intend to use during the workshop (see below).
 
 ### Required software
 
