@@ -15,7 +15,7 @@
 | **Day 2**   |  **Tuesday, 2020-05-05**                                    |
 | 12:00 PM    | [_Consultation day_](Workshop-Structure#consultation-days): CCDL Staff will be available for assistance via [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md) and [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md#zoom-on-consultation-days). <br> See our [Resources for Consultation Days](Resources-for-Consultation-Days) page.   |
 | 4:00        | End              |
-| **Day 3**   |  **Wednesday, 2020-05-06** <br> [Bulk RNA-seq](https://github.com/AlexsLemonade/training-modules/tree/856e4bdac6baa622e62786cb609209d87a879f9b/RNA-seq/README.md)                                  |
+| **Day 3**   |  **Wednesday, 2020-05-06** <br> [Intro to Bulk RNA-seq](https://github.com/AlexsLemonade/training-modules/tree/856e4bdac6baa622e62786cb609209d87a879f9b/RNA-seq/README.md) <br> [Intro to RNA-Seq Slides (PDF)](https://github.com/AlexsLemonade/2020-may-training/raw/master/slides/2020-05-06_01_Intro_to_RNAseq.pdf)                                 |
 | 12:00 PM    | Bulk RNA-seq I: [QC, trim, and quantification with Salmon](https://github.com/AlexsLemonade/training-modules/blob/master/RNA-seq/01-qc_trim_quant.md)            |
 | 12:45       | Bulk RNA-seq II: [Gene-Level Summaries with tximport](https://alexslemonade.github.io/training-modules/RNA-seq/02-gastric_cancer_tximport.nb.html) |
 | 1:30        | Bulk RNA-seq III: [Exploratory Analyses](https://alexslemonade.github.io/training-modules/RNA-seq/03-gastric_cancer_exploratory.nb.html) |
