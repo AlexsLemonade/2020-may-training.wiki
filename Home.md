@@ -14,8 +14,8 @@ Dates: 2020-05-04 through 2020-05-08
 
 Please take a look at our procedures to familiarize yourself with how we will be using these platforms throughout training:
 
-* [Zoom procedures](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md)
-* [Slack procedures](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md)
+* [Zoom procedures](https://github.com/AlexsLemonade/training-modules/blob/1c4bac78c81a772939aa11c8823d5beddbe3b283/virtual-setup/zoom-procedures.md)
+* [Slack procedures](https://github.com/AlexsLemonade/training-modules/blob/1c4bac78c81a772939aa11c8823d5beddbe3b283/virtual-setup/slack-procedures.md)
 
 ## Schedule
 
@@ -28,7 +28,7 @@ On Friday, we will reconvene for some final questions, and to allow you to prese
 
 A description of our plans and goals for the workshop can be found on the [[Workshop Structure]] page of this wiki. Please also refer to the [[schedule]] for information about timing and links relevant to each day. An overview of the modules we will cover and associated links can be found on the [[Workshop Materials]] page.
 
-On instruction days, CCDL staff will lead you through course material using [Zoom](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/zoom-procedures.md), [Slack](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/slack-procedures.md), and [RStudio Server](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/rstudio-login.md). We will record instruction and provide it to workshop attendees so they can revisit it outside of workshop hours or in case they experience disruptions during live instruction.
+On instruction days, CCDL staff will lead you through course material using [Zoom](https://github.com/AlexsLemonade/training-modules/blob/1c4bac78c81a772939aa11c8823d5beddbe3b283/virtual-setup/zoom-procedures.md), [Slack](https://github.com/AlexsLemonade/training-modules/blob/1c4bac78c81a772939aa11c8823d5beddbe3b283/virtual-setup/slack-procedures.md), and [RStudio Server](https://github.com/AlexsLemonade/training-modules/blob/1c4bac78c81a772939aa11c8823d5beddbe3b283/virtual-setup/rstudio-login.md). We will record instruction and provide it to workshop attendees so they can revisit it outside of workshop hours or in case they experience disruptions during live instruction.
 
 On [consultation days](Resources-for-Consultation-Days), CCDL staff will be available to answer questions and provide 1:1 assistance as you work through exercise notebooks we provide or work with your own transcriptomic data. We’ll use Zoom and Slack for these days, too.
 
