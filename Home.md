@@ -10,7 +10,7 @@ Dates: 2020-05-04 through 2020-05-08
 * If you are new to using R, we've [assembled some resources for getting starting with R](https://github.com/AlexsLemonade/2020-may-training/blob/master/R-prep.md#pre-workshop-prep-for-r-programming) that can optionally help prepare you for the workshop.
 * Please install the [required software](software-setup) and take a look at how we intend to use during the workshop (see below).
 * Sign up for the **Cancer Data Science** Slack workspace at http://ccdatalab.org/slack. Please use your full name in your profile, so we can find you easily and add you to the private meeting channel.
-* Once you have been given your username and temporary password, follow [these instructions](https://github.com/AlexsLemonade/training-modules/blob/master/virtual-setup/rstudio-login.md) to log in to our RStudio server and change your password.
+* Once you have been given your username and temporary password, follow [these instructions](https://github.com/AlexsLemonade/training-modules/blob/2020-may/virtual-setup/rstudio-login.md) to log in to our RStudio server and change your password.
 
 Please take a look at our procedures to familiarize yourself with how we will be using these platforms throughout training:
 
