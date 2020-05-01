@@ -12,13 +12,13 @@ In the `training-modules` repository, each individual module is in found a subfo
 
 In this training workshop, we will be using the following modules:
  
-- [Intro to R and the Tidyverse](https://github.com/AlexsLemonade/training-modules/tree/master/intro-to-R-tidyverse)
-- [RNA-Seq](https://github.com/AlexsLemonade/training-modules/tree/master/RNA-seq)
+- [Intro to R and the Tidyverse](https://github.com/AlexsLemonade/training-modules/tree/2020-may/intro-to-R-tidyverse)
+- [RNA-Seq](https://github.com/AlexsLemonade/training-modules/tree/2020-may/RNA-seq)
 
 
 The layout of the `training-modules` folders follow a common general structure. 
 
-<img src="https://github.com/AlexsLemonade/training-modules/blob/db20b655d60cadda15fdaeea80823fabf6314821/module_structure_detail.png" alt="Module Structure" width=600>
+<img src="https://github.com/AlexsLemonade/training-modules/blob/2020-may/module_structure_detail.png" alt="Module Structure" width=600>
 
 In these folders, you will notice that there may be two or three versions of some notebook files. 
 For example, there is a `01-intro_to_base_R-live.Rmd`, a `01-intro_to_base_R.Rmd`, and a `01-intro_to_base_R.nb.html`.
@@ -27,7 +27,7 @@ For example, there is a `01-intro_to_base_R-live.Rmd`, a `01-intro_to_base_R.Rmd
 - The `.nb.html` version of the file is a rendered web page of the notebook.
 This file can be downloaded or viewed via the links in the README file that you will see at the bottom of file listing for each module.
 
-Cheatsheets that review key functions and concepts are found in the [module-cheatsheets folder](https://github.com/AlexsLemonade/training-modules/tree/master/module-cheatsheets). 
+Cheatsheets that review key functions and concepts are found in the [module-cheatsheets folder](https://github.com/AlexsLemonade/training-modules/tree/2020-may/module-cheatsheets). 
 These are formatted both as markdown files and PDFs, with the latter likely most useful for reference. 
 
 ### RStudio Server
