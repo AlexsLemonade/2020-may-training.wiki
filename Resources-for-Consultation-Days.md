@@ -4,7 +4,16 @@ You can review the previous day's instruction materials, work through exercise n
 
 On this page, we've assembled some resources you may find helpful during these sessions. For more information about the structure of consultation days and how to get help, please review [the Consultation days section of the Workshop Structure page](Workshop-Structure#consultation-days).
 
-### Module cheatsheets
+**Table of contents**
+
+- [Module cheatsheets](#module-cheatsheets)
+- [Working with your own data on RStudio Server](#working-with-your-own-data-on-rstudio-server)
+- [Obtaining practice datasets](#obtaining-practice-datasets)
+  - [Microarray data](#microarray-data)
+  - [RNA-seq data](#rnaseq-data)
+    - [Getting a copy of the SRAdb example notebook in your home directory on RStudio Server](#getting-a-copy-of-the-sradb-example-notebook-in-your-home-directory-on-rstudio-server) 
+
+## Module cheatsheets
 
 The [`modules-cheatsheets` directory](https://github.com/AlexsLemonade/training-modules/tree/2020-may/module-cheatsheets) of our [GitHub repository of training materials](https://github.com/AlexsLemonade/training-modules) contains Markdown and PDF version of "cheatsheets" that contain tables with short descriptions of functions used throughout training modules and links to documentation.
 
@@ -13,7 +22,7 @@ The [`modules-cheatsheets` directory](https://github.com/AlexsLemonade/training-
 
 You may find these helpful as you review instruction material or work through exercise notebooks.
 
-### Working with your own data on RStudio Server
+## Working with your own data on RStudio Server
 
 If you plan on working with your own data during consultations, you may find it helpful to leverage our RStudio Server. 
 
@@ -27,7 +36,7 @@ If your data is larger than 50GB, please contact an instructor.
 * Uploading datasets larger than 1GB may require splitting things up into smaller files. 
 If you need help, let us know!
 
-###  Obtaining practice datasets
+## Obtaining practice datasets
 
 The Childhood Cancer Data Lab built and maintains [refine.bio](https://www.refine.bio/), resource of uniformly processed transcriptomic data obtained from publicly available sources. 
 You can read more about how we process data in refine.bio in [our documentation](http://docs.refine.bio/en/latest/index.html).
@@ -38,21 +47,42 @@ In those examples, we use R Notebooks, which you will be familiar with from this
 
 You can start by searching [refine.bio](https://www.refine.bio/) for keywords relevant to your scientific questions and filtering to the organism and technology (e.g., microarray vs. RNA-seq; refine.bio contains both) you're interested in.
 
-
-#### Microarray data
+### Microarray data
 
 In this version of our workshop, we won't work with microarray data, but there are hundreds of thousands of microarray samples available from refine.bio.
 The microarray datasets you can download from the refine.bio web interface are quantile normalized and are distributed as TSV files you can read into R using functions we cover in training.
 The metadata is included in your download in a TSV file that starts with `metadata_`. 
 
-#### RNA-seq data
+### RNA-seq data
 
 The format of the RNA-seq data you can download from the web interface of refine.bio data differs slightly from the pipeline that we cover in training.
-
 If you identify an RNA-seq experiment from refine.bio that you'd like to use with `DESeq2` (specifically with `DESeqDataSetFromTximport`), **please send a Slack message to a CCDL instructor and they will get you access to the appropriate file.**
 
-You can obtain the metadata we have on refine.bio by adding the experiment to your dataset, navigating to the my dataset page, and then hitting download or you can just click the `Download Now` button. 
+To retrieve metadata associated with an RNA-seq experiment (e.g., tissue, genotype), you can use an R package called [`SRAdb`](https://www.bioconductor.org/packages/release/bioc/html/SRAdb.html).
+Your instructors have put together a detailed example of how to get a TSV file of sample attributes with the appropriate accession codes for use with RNA-seq data from refine.bio.
 
-If you download the experiment [`SRP091988`](https://www.refine.bio/experiments/SRP091988/6-phosphofructo-2-kinase-fructose-2-6-biphosphatase-4-is-essential-for-p53-null-cancer-cells) from refine.bio, you will see two TSV files for that experiment in the zip file: `SRP091988/SRP091988.tsv` and `SRP091988/metadata_SRP091988.tsv`.
-The metadata is in `SRP091988/metadata_SRP091988.tsv`.
- `SRP091988/SRP091988.tsv` contains slightly different values than we cover in training and can essentially be replaced by the file supplied by your instructor.
+You can view a rendered version of the R Notebook with the example here: [`retrieve-SRAdb-metadata.nb.html`](https://alexslemonade.github.io/2020-may-training/retrieve-SRAdb-metadata.nb.html)
+
+The relevant files from `SRAdb` have already been downloaded to the RStudio Server in the interest of space.
+
+#### Getting a copy of the SRAdb example notebook in your home directory on RStudio Server
+
+To get an up-to-date copy of the Rmd file onto RStudio Server, first navigate to your **Terminal**. 
+Make sure your current directory is your home directory by entering the following into Terminal and hitting Enter:
+
+```sh
+# Navigate to your home directory in Terminal
+cd ~
+```
+
+Then you're ready to download a copy of the Rmd file using [`wget`](https://en.wikipedia.org/wiki/Wget), which is a command line tool you can use to retrieve content from web servers:
+
+```sh
+# Download the file "raw" retrieve-SRAdb-metadata.Rmd file from this training's repository
+# Here `master` specifies that this will be the most up-to-date version of the Rmd file
+# This will place the file in the current directory, which will be ~ (your home directory)
+wget https://github.com/AlexsLemonade/2020-may-training/raw/master/retrieve-SRAdb-metadata.Rmd
+```
+
+You should see `retrieve-SRAdb-metadata.Rmd` in your home directory once the download completes.
+You can open the Rmd file as normal.
