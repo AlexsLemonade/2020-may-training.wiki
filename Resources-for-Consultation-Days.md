@@ -11,7 +11,11 @@ On this page, we've assembled some resources you may find helpful during these s
 - [Obtaining practice datasets](#obtaining-practice-datasets)
   - [Microarray data](#microarray-data)
   - [RNA-seq data](#rnaseq-data)
-    - [Getting a copy of the SRAdb example notebook in your home directory on RStudio Server](#getting-a-copy-of-the-sradb-example-notebook-in-your-home-directory-on-rstudio-server) 
+    - [Getting a copy of the SRAdb example notebook in your home directory on RStudio Server](#getting-a-copy-of-the-sradb-example-notebook-in-your-home-directory-on-rstudio-server)
+- [Transcriptome indices for non-human organisms](#transcriptome-indices-for-non-human-organisms)
+  - [_Mus musculus_](#mus-musculus)
+  - [_Danio rerio_](#danio-rerio)
+  - [_Canis lupus familiaris_](#canis-lupus-familiaris) 
 
 ## Module cheatsheets
 
@@ -86,3 +90,41 @@ wget https://github.com/AlexsLemonade/2020-may-training/raw/master/retrieve-SRAd
 
 You should see `retrieve-SRAdb-metadata.Rmd` in your home directory once the download completes.
 You can open the Rmd file as normal.
+
+## Transcriptome indices for non-human organisms
+
+During the introduction to bulk RNA-seq module, we use human data.
+We include transcriptome indices for human in `training-modules/RNA-seq/index/`.
+If you have non-human RNA-seq data you would like to quantify, we have prepared indices for select non-human organisms relevant to the study of childhood cancer.
+
+If you have RNA-seq data for an organism that is not listed, please post in the training-specific Slack channel and let your instructors know.
+
+### _Mus musculus_
+
+Ensembl GRCm38 (mm10)
+
+| File description | File use | File path |
+|------------------|----------|-----------|
+| Mouse Salmon index `-k 23` | Salmon index for use with `salmon quant`; appropriate for reads shorter than 75bp or for increased sensitivity with `--validateMappings` ([docs](https://salmon.readthedocs.io/en/latest/salmon.html#preparing-transcriptome-indices-mapping-based-mode)) | `~shared-data/reference/refgenie/mm10_cdna/salmon_index/short/short` |
+| Mouse Salmon index `-k 31` | Salmon index for use with `salmon quant`; appropriate for reads 75bp or longer ([docs](https://salmon.readthedocs.io/en/latest/salmon.html#preparing-transcriptome-indices-mapping-based-mode)) | `~shared-data/reference/refgenie/mm10_cdna/salmon_index/long/long` |
+| Mouse transcript to gene mapping tsv (`tx2gene`) | TSV for `tx2gene` argument to `tximport::tximport()` | `~/shared-data/reference/tx2gene/Mus_musculus.GRCm38.95_tx2gene.tsv` |
+
+### _Danio rerio_
+
+Ensembl GRCz11
+
+| File description | File use | File path |
+|------------------|----------|-----------|
+| Zebrafish Salmon index `-k 23` | Salmon index for use with `salmon quant`; appropriate for reads shorter than 75bp or for increased sensitivity with `--validateMappings` ([docs](https://salmon.readthedocs.io/en/latest/salmon.html#preparing-transcriptome-indices-mapping-based-mode)) | `~shared-data/reference/refgenie/z11_cdna/salmon_index/short/short` |
+| Zebrafish Salmon index `-k 31` | Salmon index for use with `salmon quant`; appropriate for reads 75bp or longer ([docs](https://salmon.readthedocs.io/en/latest/salmon.html#preparing-transcriptome-indices-mapping-based-mode)) | `~shared-data/reference/refgenie/z11_cdna/salmon_index/long/long` |
+| Zebrafish transcript to gene mapping tsv (`tx2gene`) | TSV for `tx2gene` argument to `tximport::tximport()` | `~/shared-data/reference/tx2gene/Danio_rerio.GRCz11.95_tx2gene.tsv` |
+
+### _Canis lupus familiaris_
+
+Ensembl CanFam3.1
+
+| File description | File use | File path |
+|------------------|----------|-----------|
+| Dog Salmon index `-k 23` | Salmon index for use with `salmon quant`; appropriate for reads shorter than 75bp or for increased sensitivity with `--validateMappings` ([docs](https://salmon.readthedocs.io/en/latest/salmon.html#preparing-transcriptome-indices-mapping-based-mode)) | `~shared-data/reference/refgenie/CanFam3p1_cdna/salmon_index/short/short` |
+| Dog Salmon index `-k 31` | Salmon index for use with `salmon quant`; appropriate for reads 75bp or longer ([docs](https://salmon.readthedocs.io/en/latest/salmon.html#preparing-transcriptome-indices-mapping-based-mode)) | `~shared-data/reference/refgenie/CanFam3p1_cdna/salmon_index/long/long` |
+| Dog transcript to gene mapping tsv (`tx2gene`) | TSV for `tx2gene` argument to `tximport::tximport()` | `~/shared-data/reference/tx2gene/Canis_familiaris.CanFam3.1.95_tx2gene.tsv` |
